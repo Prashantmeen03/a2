@@ -1,0 +1,338 @@
+[
+  {
+    "name": "customer_service_tool_0",
+    "description": "This tool performs action 0 for the customer. This tool performs action 0 for the customer. This tool performs action 0 for the customer. This tool performs action 0 for the customer. This tool performs action 0 for the customer. This tool performs action 0 for the customer. This tool performs action 0 for the customer. This tool performs action 0 for the customer. This tool performs action 0 for the customer. This tool performs action 0 for the customer. This tool performs action 0 for the customer. This tool performs action 0 for the customer. This tool performs action 0 for the customer. This tool performs action 0 for the customer. This tool performs action 0 for the customer. This tool performs action 0 for the customer. This tool performs action 0 for the customer. This tool performs action 0 for the customer. This tool performs action 0 for the customer. This tool performs action 0 for the customer. ",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "param1": {
+          "type": "string",
+          "description": "A required parameter"
+        },
+        "param2": {
+          "type": "integer",
+          "description": "An optional parameter"
+        }
+      },
+      "required": [
+        "param1"
+      ]
+    },
+    "examples": [
+      {
+        "input": {
+          "param1": "test0a",
+          "param2": 1
+        },
+        "output": "success"
+      },
+      {
+        "input": {
+          "param1": "test0b",
+          "param2": 2
+        },
+        "output": "success"
+      },
+      {
+        "input": {
+          "param1": "test0c"
+        },
+        "output": "error"
+      }
+    ]
+  },
+  {
+    "name": "customer_service_tool_1",
+    "description": "This tool performs action 1 for the customer. This tool performs action 1 for the customer. This tool performs action 1 for the customer. This tool performs action 1 for the customer. This tool performs action 1 for the customer. This tool performs action 1 for the customer. This tool performs action 1 for the customer. This tool performs action 1 for the customer. This tool performs action 1 for the customer. This tool performs action 1 for the customer. This tool performs action 1 for the customer. This tool performs action 1 for the customer. This tool performs action 1 for the customer. This tool performs action 1 for the customer. This tool performs action 1 for the customer. This tool performs action 1 for the customer. This tool performs action 1 for the customer. This tool performs action 1 for the customer. This tool performs action 1 for the customer. This tool performs action 1 for the customer. ",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "param1": {
+          "type": "string",
+          "description": "A required parameter"
+        },
+        "param2": {
+          "type": "integer",
+          "description": "An optional parameter"
+        }
+      },
+      "required": [
+        "param1"
+      ]
+    },
+    "examples": [
+      {
+        "input": {
+          "param1": "test1a",
+          "param2": 1
+        },
+        "output": "success"
+      },
+      {
+        "input": {
+          "param1": "test1b",
+          "param2": 2
+        },
+        "output": "success"
+      },
+      {
+        "input": {
+          "param1": "test1c"
+        },
+        "output": "error"
+      }
+    ]
+  },
+  {
+    "name": "customer_service_tool_2",
+    "description": "This tool performs action 2 for the customer. This tool performs action 2 for the customer. This tool performs action 2 for the customer. This tool performs action 2 for the customer. This tool performs action 2 for the customer. This tool performs action 2 for the customer. This tool performs action 2 for the customer. This tool performs action 2 for the customer. This tool performs action 2 for the customer. This tool performs action 2 for the customer. This tool performs action 2 for the customer. This tool performs action 2 for the customer. This tool performs action 2 for the customer. This tool performs action 2 for the customer. This tool performs action 2 for the customer. This tool performs action 2 for the customer. This tool performs action 2 for the customer. This tool performs action 2 for the customer. This tool performs action 2 for the customer. This tool performs action 2 for the customer. ",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "param1": {
+          "type": "string",
+          "description": "A required parameter"
+        },
+        "param2": {
+          "type": "integer",
+          "description": "An optional parameter"
+        }
+      },
+      "required": [
+        "param1"
+      ]
+    },
+    "examples": [
+      {
+        "input": {
+          "param1": "test2a",
+          "param2": 1
+        },
+        "output": "success"
+      },
+      {
+        "input": {
+          "param1": "test2b",
+          "param2": 2
+        },
+        "output": "success"
+      },
+      {
+        "input": {
+          "param1": "test2c"
+        },
+        "output": "error"
+      }
+    ]
+  },
+  {
+    "name": "customer_service_tool_3",
+    "description": "This tool performs action 3 for the customer. This tool performs action 3 for the customer. This tool performs action 3 for the customer. This tool performs action 3 for the customer. This tool performs action 3 for the customer. This tool performs action 3 for the customer. This tool performs action 3 for the customer. This tool performs action 3 for the customer. This tool performs action 3 for the customer. This tool performs action 3 for the customer. This tool performs action 3 for the customer. This tool performs action 3 for the customer. This tool performs action 3 for the customer. This tool performs action 3 for the customer. This tool performs action 3 for the customer. This tool performs action 3 for the customer. This tool performs action 3 for the customer. This tool performs action 3 for the customer. This tool performs action 3 for the customer. This tool performs action 3 for the customer. ",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "param1": {
+          "type": "string",
+          "description": "A required parameter"
+        },
+        "param2": {
+          "type": "integer",
+          "description": "An optional parameter"
+        }
+      },
+      "required": [
+        "param1"
+      ]
+    },
+    "examples": [
+      {
+        "input": {
+          "param1": "test3a",
+          "param2": 1
+        },
+        "output": "success"
+      },
+      {
+        "input": {
+          "param1": "test3b",
+          "param2": 2
+        },
+        "output": "success"
+      },
+      {
+        "input": {
+          "param1": "test3c"
+        },
+        "output": "error"
+      }
+    ]
+  },
+  {
+    "name": "customer_service_tool_4",
+    "description": "This tool performs action 4 for the customer. This tool performs action 4 for the customer. This tool performs action 4 for the customer. This tool performs action 4 for the customer. This tool performs action 4 for the customer. This tool performs action 4 for the customer. This tool performs action 4 for the customer. This tool performs action 4 for the customer. This tool performs action 4 for the customer. This tool performs action 4 for the customer. This tool performs action 4 for the customer. This tool performs action 4 for the customer. This tool performs action 4 for the customer. This tool performs action 4 for the customer. This tool performs action 4 for the customer. This tool performs action 4 for the customer. This tool performs action 4 for the customer. This tool performs action 4 for the customer. This tool performs action 4 for the customer. This tool performs action 4 for the customer. ",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "param1": {
+          "type": "string",
+          "description": "A required parameter"
+        },
+        "param2": {
+          "type": "integer",
+          "description": "An optional parameter"
+        }
+      },
+      "required": [
+        "param1"
+      ]
+    },
+    "examples": [
+      {
+        "input": {
+          "param1": "test4a",
+          "param2": 1
+        },
+        "output": "success"
+      },
+      {
+        "input": {
+          "param1": "test4b",
+          "param2": 2
+        },
+        "output": "success"
+      },
+      {
+        "input": {
+          "param1": "test4c"
+        },
+        "output": "error"
+      }
+    ]
+  },
+  {
+    "name": "customer_service_tool_5",
+    "description": "This tool performs action 5 for the customer. This tool performs action 5 for the customer. This tool performs action 5 for the customer. This tool performs action 5 for the customer. This tool performs action 5 for the customer. This tool performs action 5 for the customer. This tool performs action 5 for the customer. This tool performs action 5 for the customer. This tool performs action 5 for the customer. This tool performs action 5 for the customer. This tool performs action 5 for the customer. This tool performs action 5 for the customer. This tool performs action 5 for the customer. This tool performs action 5 for the customer. This tool performs action 5 for the customer. This tool performs action 5 for the customer. This tool performs action 5 for the customer. This tool performs action 5 for the customer. This tool performs action 5 for the customer. This tool performs action 5 for the customer. ",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "param1": {
+          "type": "string",
+          "description": "A required parameter"
+        },
+        "param2": {
+          "type": "integer",
+          "description": "An optional parameter"
+        }
+      },
+      "required": [
+        "param1"
+      ]
+    },
+    "examples": [
+      {
+        "input": {
+          "param1": "test5a",
+          "param2": 1
+        },
+        "output": "success"
+      },
+      {
+        "input": {
+          "param1": "test5b",
+          "param2": 2
+        },
+        "output": "success"
+      },
+      {
+        "input": {
+          "param1": "test5c"
+        },
+        "output": "error"
+      }
+    ]
+  },
+  {
+    "name": "customer_service_tool_6",
+    "description": "This tool performs action 6 for the customer. This tool performs action 6 for the customer. This tool performs action 6 for the customer. This tool performs action 6 for the customer. This tool performs action 6 for the customer. This tool performs action 6 for the customer. This tool performs action 6 for the customer. This tool performs action 6 for the customer. This tool performs action 6 for the customer. This tool performs action 6 for the customer. This tool performs action 6 for the customer. This tool performs action 6 for the customer. This tool performs action 6 for the customer. This tool performs action 6 for the customer. This tool performs action 6 for the customer. This tool performs action 6 for the customer. This tool performs action 6 for the customer. This tool performs action 6 for the customer. This tool performs action 6 for the customer. This tool performs action 6 for the customer. ",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "param1": {
+          "type": "string",
+          "description": "A required parameter"
+        },
+        "param2": {
+          "type": "integer",
+          "description": "An optional parameter"
+        }
+      },
+      "required": [
+        "param1"
+      ]
+    },
+    "examples": [
+      {
+        "input": {
+          "param1": "test6a",
+          "param2": 1
+        },
+        "output": "success"
+      },
+      {
+        "input": {
+          "param1": "test6b",
+          "param2": 2
+        },
+        "output": "success"
+      },
+      {
+        "input": {
+          "param1": "test6c"
+        },
+        "output": "error"
+      }
+    ]
+  },
+  {
+    "name": "customer_service_tool_7",
+    "description": "This tool performs action 7 for the customer. This tool performs action 7 for the customer. This tool performs action 7 for the customer. This tool performs action 7 for the customer. This tool performs action 7 for the customer. This tool performs action 7 for the customer. This tool performs action 7 for the customer. This tool performs action 7 for the customer. This tool performs action 7 for the customer. This tool performs action 7 for the customer. This tool performs action 7 for the customer. This tool performs action 7 for the customer. This tool performs action 7 for the customer. This tool performs action 7 for the customer. This tool performs action 7 for the customer. This tool performs action 7 for the customer. This tool performs action 7 for the customer. This tool performs action 7 for the customer. This tool performs action 7 for the customer. This tool performs action 7 for the customer. ",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "param1": {
+          "type": "string",
+          "description": "A required parameter"
+        },
+        "param2": {
+          "type": "integer",
+          "description": "An optional parameter"
+        }
+      },
+      "required": [
+        "param1"
+      ]
+    },
+    "examples": [
+      {
+        "input": {
+          "param1": "test7a",
+          "param2": 1
+        },
+        "output": "success"
+      },
+      {
+        "input": {
+          "param1": "test7b",
+          "param2": 2
+        },
+        "output": "success"
+      },
+      {
+        "input": {
+          "param1": "test7c"
+        },
+        "output": "error"
+      }
+    ]
+  }
+]
